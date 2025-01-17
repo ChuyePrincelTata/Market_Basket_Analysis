@@ -1,0 +1,22 @@
+ProductID,ProductName,Category,UnitPrice
+1,Rice,Food,13000
+2,Beans,Food,1000
+3,Palm Oil,Food,1550
+4,Soap,Household,750
+5,Toothpaste,Personal Care,750
+6,Sugar,Food,1500
+7,Cooking Oil,Food,2100
+8,Matches,Household,100
+9,Tomato Paste,Food,1250
+10,Detergent,Household,500
+11,Tissue Paper,Personal Care,500
+12,Milk Powder,Food,750
+13,Flour,Food,1250
+14,Maggie Cubes,Food,150
+15,Corn,Food,1000
+16,Notebook,Stationery,1350
+17,Pen,Stationery,300
+18,Broom,Household,850
+19,Shoes,Clothing,9000
+20,Clothing,Clothing,7000
+21,Salt,Food,500

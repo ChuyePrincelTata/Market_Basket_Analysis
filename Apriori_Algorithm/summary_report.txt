@@ -1,0 +1,705 @@
+MARKET BASKET ANALYSIS SUMMARY REPORT
+===================================
+
+Total Transactions: 5000
+
+FREQUENT ITEMSETS:
+==================
+     support                      itemsets
+0     0.1300                       (Beans)
+1     0.1306                       (Broom)
+2     0.1364                    (Clothing)
+3     0.1354                 (Cooking Oil)
+4     0.1402                        (Corn)
+5     0.1394                   (Detergent)
+6     0.1286                       (Flour)
+7     0.1332                (Maggie Cubes)
+8     0.1368                     (Matches)
+9     0.1360                 (Milk Powder)
+10    0.1382                    (Notebook)
+11    0.1322                    (Palm Oil)
+12    0.1348                         (Pen)
+13    0.1298                        (Rice)
+14    0.1262                        (Salt)
+15    0.1330                       (Shoes)
+16    0.1274                        (Soap)
+17    0.1336                       (Sugar)
+18    0.1326                (Tissue Paper)
+19    0.1290                (Tomato Paste)
+20    0.1246                  (Toothpaste)
+21    0.0154                (Broom, Beans)
+22    0.0158             (Clothing, Beans)
+23    0.0164          (Cooking Oil, Beans)
+24    0.0168                 (Corn, Beans)
+25    0.0152            (Detergent, Beans)
+26    0.0184                (Flour, Beans)
+27    0.0162         (Maggie Cubes, Beans)
+28    0.0132              (Matches, Beans)
+29    0.0148          (Milk Powder, Beans)
+30    0.0152             (Notebook, Beans)
+31    0.0168             (Beans, Palm Oil)
+32    0.0134                  (Beans, Pen)
+33    0.0150                 (Rice, Beans)
+34    0.0138                 (Beans, Salt)
+35    0.0142                (Shoes, Beans)
+36    0.0186                 (Soap, Beans)
+37    0.0176                (Sugar, Beans)
+38    0.0178         (Beans, Tissue Paper)
+39    0.0156         (Beans, Tomato Paste)
+40    0.0140           (Toothpaste, Beans)
+41    0.0168             (Broom, Clothing)
+42    0.0166          (Broom, Cooking Oil)
+43    0.0156                 (Broom, Corn)
+44    0.0162            (Broom, Detergent)
+45    0.0168                (Broom, Flour)
+46    0.0146         (Broom, Maggie Cubes)
+47    0.0184              (Broom, Matches)
+48    0.0126          (Broom, Milk Powder)
+49    0.0196             (Broom, Notebook)
+50    0.0148             (Broom, Palm Oil)
+51    0.0158                  (Broom, Pen)
+52    0.0172                 (Broom, Rice)
+53    0.0136                 (Broom, Salt)
+54    0.0168                (Broom, Shoes)
+55    0.0138                 (Broom, Soap)
+56    0.0162                (Broom, Sugar)
+57    0.0152         (Broom, Tissue Paper)
+58    0.0154         (Broom, Tomato Paste)
+59    0.0138           (Broom, Toothpaste)
+60    0.0186       (Clothing, Cooking Oil)
+61    0.0174              (Clothing, Corn)
+62    0.0160         (Clothing, Detergent)
+63    0.0168             (Clothing, Flour)
+64    0.0162      (Clothing, Maggie Cubes)
+65    0.0138           (Clothing, Matches)
+66    0.0166       (Clothing, Milk Powder)
+67    0.0146          (Clothing, Notebook)
+68    0.0172          (Clothing, Palm Oil)
+69    0.0196               (Clothing, Pen)
+70    0.0164              (Clothing, Rice)
+71    0.0160              (Clothing, Salt)
+72    0.0140             (Clothing, Shoes)
+73    0.0168              (Clothing, Soap)
+74    0.0168             (Clothing, Sugar)
+75    0.0176      (Clothing, Tissue Paper)
+76    0.0136      (Clothing, Tomato Paste)
+77    0.0178        (Clothing, Toothpaste)
+78    0.0150           (Corn, Cooking Oil)
+79    0.0176      (Cooking Oil, Detergent)
+80    0.0146          (Cooking Oil, Flour)
+81    0.0142   (Cooking Oil, Maggie Cubes)
+82    0.0144        (Cooking Oil, Matches)
+83    0.0166    (Milk Powder, Cooking Oil)
+84    0.0170       (Cooking Oil, Notebook)
+85    0.0120       (Cooking Oil, Palm Oil)
+86    0.0156            (Cooking Oil, Pen)
+87    0.0168           (Cooking Oil, Rice)
+88    0.0152           (Cooking Oil, Salt)
+89    0.0168          (Shoes, Cooking Oil)
+90    0.0140           (Soap, Cooking Oil)
+91    0.0166          (Cooking Oil, Sugar)
+92    0.0166   (Cooking Oil, Tissue Paper)
+93    0.0170   (Cooking Oil, Tomato Paste)
+94    0.0164     (Toothpaste, Cooking Oil)
+95    0.0164             (Corn, Detergent)
+96    0.0158                 (Corn, Flour)
+97    0.0168          (Corn, Maggie Cubes)
+98    0.0182               (Corn, Matches)
+99    0.0150           (Corn, Milk Powder)
+100   0.0170              (Corn, Notebook)
+101   0.0178              (Corn, Palm Oil)
+102   0.0178                   (Corn, Pen)
+103   0.0196                  (Corn, Rice)
+104   0.0178                  (Corn, Salt)
+105   0.0162                 (Corn, Shoes)
+106   0.0176                  (Corn, Soap)
+107   0.0162                 (Corn, Sugar)
+108   0.0186          (Corn, Tissue Paper)
+109   0.0150          (Corn, Tomato Paste)
+110   0.0176            (Corn, Toothpaste)
+111   0.0182            (Detergent, Flour)
+112   0.0182     (Detergent, Maggie Cubes)
+113   0.0180          (Detergent, Matches)
+114   0.0190      (Milk Powder, Detergent)
+115   0.0152         (Detergent, Notebook)
+116   0.0166         (Detergent, Palm Oil)
+117   0.0184              (Detergent, Pen)
+118   0.0160             (Detergent, Rice)
+119   0.0146             (Detergent, Salt)
+120   0.0170            (Shoes, Detergent)
+121   0.0164             (Soap, Detergent)
+122   0.0162            (Detergent, Sugar)
+123   0.0142     (Detergent, Tissue Paper)
+124   0.0206     (Detergent, Tomato Paste)
+125   0.0166       (Toothpaste, Detergent)
+126   0.0150         (Maggie Cubes, Flour)
+127   0.0166              (Flour, Matches)
+128   0.0138          (Milk Powder, Flour)
+129   0.0200             (Flour, Notebook)
+130   0.0128             (Flour, Palm Oil)
+131   0.0136                  (Flour, Pen)
+132   0.0156                 (Flour, Rice)
+133   0.0128                 (Flour, Salt)
+134   0.0176                (Shoes, Flour)
+135   0.0122                 (Soap, Flour)
+136   0.0142                (Sugar, Flour)
+137   0.0144         (Flour, Tissue Paper)
+138   0.0164         (Flour, Tomato Paste)
+139   0.0138           (Toothpaste, Flour)
+140   0.0172       (Maggie Cubes, Matches)
+141   0.0186   (Milk Powder, Maggie Cubes)
+142   0.0158      (Maggie Cubes, Notebook)
+143   0.0172      (Maggie Cubes, Palm Oil)
+144   0.0148           (Maggie Cubes, Pen)
+145   0.0154          (Maggie Cubes, Rice)
+146   0.0132          (Maggie Cubes, Salt)
+147   0.0178         (Shoes, Maggie Cubes)
+148   0.0148          (Soap, Maggie Cubes)
+149   0.0182         (Sugar, Maggie Cubes)
+150   0.0160  (Maggie Cubes, Tissue Paper)
+151   0.0188  (Maggie Cubes, Tomato Paste)
+152   0.0110    (Toothpaste, Maggie Cubes)
+153   0.0154        (Milk Powder, Matches)
+154   0.0182           (Matches, Notebook)
+155   0.0164           (Matches, Palm Oil)
+156   0.0160                (Matches, Pen)
+157   0.0158               (Matches, Rice)
+158   0.0144               (Matches, Salt)
+159   0.0208              (Shoes, Matches)
+160   0.0146               (Soap, Matches)
+161   0.0152              (Sugar, Matches)
+162   0.0172       (Matches, Tissue Paper)
+163   0.0168       (Matches, Tomato Paste)
+164   0.0156         (Toothpaste, Matches)
+165   0.0170       (Milk Powder, Notebook)
+166   0.0166       (Milk Powder, Palm Oil)
+167   0.0190            (Milk Powder, Pen)
+168   0.0152           (Milk Powder, Rice)
+169   0.0178           (Milk Powder, Salt)
+170   0.0160          (Shoes, Milk Powder)
+171   0.0160           (Soap, Milk Powder)
+172   0.0146          (Milk Powder, Sugar)
+173   0.0142   (Milk Powder, Tissue Paper)
+174   0.0160   (Milk Powder, Tomato Paste)
+175   0.0162     (Toothpaste, Milk Powder)
+176   0.0180          (Notebook, Palm Oil)
+177   0.0168               (Notebook, Pen)
+178   0.0162              (Rice, Notebook)
+179   0.0180              (Notebook, Salt)
+180   0.0140             (Shoes, Notebook)
+181   0.0144              (Soap, Notebook)
+182   0.0180             (Sugar, Notebook)
+183   0.0168      (Notebook, Tissue Paper)
+184   0.0176      (Notebook, Tomato Paste)
+185   0.0158        (Toothpaste, Notebook)
+186   0.0182               (Palm Oil, Pen)
+187   0.0158              (Rice, Palm Oil)
+188   0.0146              (Palm Oil, Salt)
+189   0.0180             (Shoes, Palm Oil)
+190   0.0172              (Soap, Palm Oil)
+191   0.0168             (Sugar, Palm Oil)
+192   0.0158      (Palm Oil, Tissue Paper)
+193   0.0146      (Palm Oil, Tomato Paste)
+194   0.0140        (Toothpaste, Palm Oil)
+195   0.0154                   (Rice, Pen)
+196   0.0136                   (Salt, Pen)
+197   0.0158                  (Shoes, Pen)
+198   0.0152                   (Soap, Pen)
+199   0.0178                  (Sugar, Pen)
+200   0.0152           (Pen, Tissue Paper)
+201   0.0160           (Pen, Tomato Paste)
+202   0.0166             (Toothpaste, Pen)
+203   0.0128                  (Rice, Salt)
+204   0.0150                 (Shoes, Rice)
+205   0.0154                  (Soap, Rice)
+206   0.0172                 (Sugar, Rice)
+207   0.0156          (Rice, Tissue Paper)
+208   0.0162          (Rice, Tomato Paste)
+209   0.0144            (Toothpaste, Rice)
+210   0.0172                 (Shoes, Salt)
+211   0.0130                  (Soap, Salt)
+212   0.0150                 (Sugar, Salt)
+213   0.0162          (Salt, Tissue Paper)
+214   0.0158          (Salt, Tomato Paste)
+215   0.0150            (Toothpaste, Salt)
+216   0.0152                 (Shoes, Soap)
+217   0.0156                (Shoes, Sugar)
+218   0.0168         (Shoes, Tissue Paper)
+219   0.0144         (Shoes, Tomato Paste)
+220   0.0134           (Toothpaste, Shoes)
+221   0.0156                 (Soap, Sugar)
+222   0.0148          (Soap, Tissue Paper)
+223   0.0156          (Soap, Tomato Paste)
+224   0.0160            (Toothpaste, Soap)
+225   0.0160         (Sugar, Tissue Paper)
+226   0.0148         (Sugar, Tomato Paste)
+227   0.0150           (Toothpaste, Sugar)
+228   0.0142  (Tomato Paste, Tissue Paper)
+229   0.0158    (Toothpaste, Tissue Paper)
+230   0.0130    (Toothpaste, Tomato Paste)
+
+ASSOCIATION RULES:
+==================
+
+Rule 207:
+IF customer buys: Detergent
+THEY are likely to buy: Tomato Paste
+Confidence: 0.15
+Lift: 1.15
+Support: 0.02
+--------------------------------------------------
+Rule 208:
+IF customer buys: Tomato Paste
+THEY are likely to buy: Detergent
+Confidence: 0.16
+Lift: 1.15
+Support: 0.02
+--------------------------------------------------
+Rule 278:
+IF customer buys: Matches
+THEY are likely to buy: Shoes
+Confidence: 0.15
+Lift: 1.14
+Support: 0.02
+--------------------------------------------------
+Rule 277:
+IF customer buys: Shoes
+THEY are likely to buy: Matches
+Confidence: 0.16
+Lift: 1.14
+Support: 0.02
+--------------------------------------------------
+Rule 217:
+IF customer buys: Flour
+THEY are likely to buy: Notebook
+Confidence: 0.16
+Lift: 1.13
+Support: 0.02
+--------------------------------------------------
+Rule 218:
+IF customer buys: Notebook
+THEY are likely to buy: Flour
+Confidence: 0.14
+Lift: 1.13
+Support: 0.02
+--------------------------------------------------
+Rule 31:
+IF customer buys: Soap
+THEY are likely to buy: Beans
+Confidence: 0.15
+Lift: 1.12
+Support: 0.02
+--------------------------------------------------
+Rule 32:
+IF customer buys: Beans
+THEY are likely to buy: Soap
+Confidence: 0.14
+Lift: 1.12
+Support: 0.02
+--------------------------------------------------
+Rule 12:
+IF customer buys: Beans
+THEY are likely to buy: Flour
+Confidence: 0.14
+Lift: 1.10
+Support: 0.02
+--------------------------------------------------
+Rule 11:
+IF customer buys: Flour
+THEY are likely to buy: Beans
+Confidence: 0.14
+Lift: 1.10
+Support: 0.02
+--------------------------------------------------
+Rule 261:
+IF customer buys: Maggie Cubes
+THEY are likely to buy: Tomato Paste
+Confidence: 0.14
+Lift: 1.09
+Support: 0.02
+--------------------------------------------------
+Rule 262:
+IF customer buys: Tomato Paste
+THEY are likely to buy: Maggie Cubes
+Confidence: 0.15
+Lift: 1.09
+Support: 0.02
+--------------------------------------------------
+Rule 58:
+IF customer buys: Notebook
+THEY are likely to buy: Broom
+Confidence: 0.14
+Lift: 1.09
+Support: 0.02
+--------------------------------------------------
+Rule 57:
+IF customer buys: Broom
+THEY are likely to buy: Notebook
+Confidence: 0.15
+Lift: 1.09
+Support: 0.02
+--------------------------------------------------
+Rule 165:
+IF customer buys: Corn
+THEY are likely to buy: Rice
+Confidence: 0.14
+Lift: 1.08
+Support: 0.02
+--------------------------------------------------
+Rule 166:
+IF customer buys: Rice
+THEY are likely to buy: Corn
+Confidence: 0.15
+Lift: 1.08
+Support: 0.02
+--------------------------------------------------
+Rule 98:
+IF customer buys: Pen
+THEY are likely to buy: Clothing
+Confidence: 0.15
+Lift: 1.07
+Support: 0.02
+--------------------------------------------------
+Rule 97:
+IF customer buys: Clothing
+THEY are likely to buy: Pen
+Confidence: 0.14
+Lift: 1.07
+Support: 0.02
+--------------------------------------------------
+Rule 113:
+IF customer buys: Clothing
+THEY are likely to buy: Toothpaste
+Confidence: 0.13
+Lift: 1.05
+Support: 0.02
+--------------------------------------------------
+Rule 114:
+IF customer buys: Toothpaste
+THEY are likely to buy: Clothing
+Confidence: 0.14
+Lift: 1.05
+Support: 0.02
+--------------------------------------------------
+Rule 298:
+IF customer buys: Salt
+THEY are likely to buy: Milk Powder
+Confidence: 0.14
+Lift: 1.04
+Support: 0.02
+--------------------------------------------------
+Rule 297:
+IF customer buys: Milk Powder
+THEY are likely to buy: Salt
+Confidence: 0.13
+Lift: 1.04
+Support: 0.02
+--------------------------------------------------
+Rule 294:
+IF customer buys: Pen
+THEY are likely to buy: Milk Powder
+Confidence: 0.14
+Lift: 1.04
+Support: 0.02
+--------------------------------------------------
+Rule 293:
+IF customer buys: Milk Powder
+THEY are likely to buy: Pen
+Confidence: 0.14
+Lift: 1.04
+Support: 0.02
+--------------------------------------------------
+Rule 35:
+IF customer buys: Beans
+THEY are likely to buy: Tissue Paper
+Confidence: 0.14
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 36:
+IF customer buys: Tissue Paper
+THEY are likely to buy: Beans
+Confidence: 0.13
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 317:
+IF customer buys: Notebook
+THEY are likely to buy: Salt
+Confidence: 0.13
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 318:
+IF customer buys: Salt
+THEY are likely to buy: Notebook
+Confidence: 0.14
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 53:
+IF customer buys: Broom
+THEY are likely to buy: Matches
+Confidence: 0.14
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 54:
+IF customer buys: Matches
+THEY are likely to buy: Broom
+Confidence: 0.13
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 228:
+IF customer buys: Flour
+THEY are likely to buy: Shoes
+Confidence: 0.14
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 227:
+IF customer buys: Shoes
+THEY are likely to buy: Flour
+Confidence: 0.13
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 241:
+IF customer buys: Milk Powder
+THEY are likely to buy: Maggie Cubes
+Confidence: 0.14
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 242:
+IF customer buys: Maggie Cubes
+THEY are likely to buy: Milk Powder
+Confidence: 0.14
+Lift: 1.03
+Support: 0.02
+--------------------------------------------------
+Rule 379:
+IF customer buys: Shoes
+THEY are likely to buy: Salt
+Confidence: 0.13
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 380:
+IF customer buys: Salt
+THEY are likely to buy: Shoes
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 337:
+IF customer buys: Shoes
+THEY are likely to buy: Palm Oil
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 338:
+IF customer buys: Palm Oil
+THEY are likely to buy: Shoes
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 258:
+IF customer buys: Maggie Cubes
+THEY are likely to buy: Sugar
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 257:
+IF customer buys: Sugar
+THEY are likely to buy: Maggie Cubes
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 332:
+IF customer buys: Pen
+THEY are likely to buy: Palm Oil
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 331:
+IF customer buys: Palm Oil
+THEY are likely to buy: Pen
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 340:
+IF customer buys: Palm Oil
+THEY are likely to buy: Soap
+Confidence: 0.13
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 339:
+IF customer buys: Soap
+THEY are likely to buy: Palm Oil
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 181:
+IF customer buys: Detergent
+THEY are likely to buy: Flour
+Confidence: 0.13
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 182:
+IF customer buys: Flour
+THEY are likely to buy: Detergent
+Confidence: 0.14
+Lift: 1.02
+Support: 0.02
+--------------------------------------------------
+Rule 63:
+IF customer buys: Broom
+THEY are likely to buy: Rice
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 64:
+IF customer buys: Rice
+THEY are likely to buy: Broom
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 33:
+IF customer buys: Sugar
+THEY are likely to buy: Beans
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 34:
+IF customer buys: Beans
+THEY are likely to buy: Sugar
+Confidence: 0.14
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 408:
+IF customer buys: Soap
+THEY are likely to buy: Toothpaste
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 407:
+IF customer buys: Toothpaste
+THEY are likely to buy: Soap
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 179:
+IF customer buys: Corn
+THEY are likely to buy: Toothpaste
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 180:
+IF customer buys: Toothpaste
+THEY are likely to buy: Corn
+Confidence: 0.14
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 79:
+IF customer buys: Clothing
+THEY are likely to buy: Cooking Oil
+Confidence: 0.14
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 80:
+IF customer buys: Cooking Oil
+THEY are likely to buy: Clothing
+Confidence: 0.14
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 167:
+IF customer buys: Corn
+THEY are likely to buy: Salt
+Confidence: 0.13
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 168:
+IF customer buys: Salt
+THEY are likely to buy: Corn
+Confidence: 0.14
+Lift: 1.01
+Support: 0.02
+--------------------------------------------------
+Rule 254:
+IF customer buys: Maggie Cubes
+THEY are likely to buy: Shoes
+Confidence: 0.13
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 253:
+IF customer buys: Shoes
+THEY are likely to buy: Maggie Cubes
+Confidence: 0.13
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 188:
+IF customer buys: Detergent
+THEY are likely to buy: Milk Powder
+Confidence: 0.14
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 187:
+IF customer buys: Milk Powder
+THEY are likely to buy: Detergent
+Confidence: 0.14
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 176:
+IF customer buys: Tissue Paper
+THEY are likely to buy: Corn
+Confidence: 0.14
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 175:
+IF customer buys: Corn
+THEY are likely to buy: Tissue Paper
+Confidence: 0.13
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 49:
+IF customer buys: Broom
+THEY are likely to buy: Flour
+Confidence: 0.13
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------
+Rule 50:
+IF customer buys: Flour
+THEY are likely to buy: Broom
+Confidence: 0.13
+Lift: 1.00
+Support: 0.02
+--------------------------------------------------

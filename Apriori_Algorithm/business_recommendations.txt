@@ -1,0 +1,18 @@
+BUSINESS RECOMMENDATIONS
+=======================
+
+
+PRODUCT_PLACEMENT:
+
+BUNDLING:
+
+INVENTORY:
+- Maintain higher stock of Salt (importance: 0.06)
+- Maintain higher stock of Palm Oil (importance: 0.06)
+- Maintain higher stock of Rice (importance: 0.06)
+- Maintain higher stock of Notebook (importance: 0.06)
+- Maintain higher stock of Pen (importance: 0.06)
+
+MARKETING:
+
+Model Accuracy: 0.83
